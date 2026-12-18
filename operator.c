@@ -7,5 +7,14 @@ int main()
     int a;
     printf("enter the unit");
     scanf("%d",&a);
-    printf("")
+    if(a==5)
+    {
+
+    
+    printf("equal");
+    }
+    else
+    {
+        printf("not equal");
+    }
 }
